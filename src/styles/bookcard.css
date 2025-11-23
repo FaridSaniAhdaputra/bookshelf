@@ -1,0 +1,55 @@
+.book-card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 18px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: 0.2s ease;
+}
+
+.book-card:hover {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.book-icon {
+  font-size: 28px;
+}
+
+.book-title {
+  font-size: 18px;
+}
+
+.book-info p {
+  color: #555;
+  font-size: 14px;
+  margin: 2px 0;
+}
+
+/* ACTION BUTTON */
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.actions button,
+.btn-detail {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  border: 1px solid #ddd;
+  background: #f7f7f7;
+  transition: 0.15s;
+}
+
+.actions button:hover,
+.btn-detail:hover {
+  background: #eee;
+}
+
+.btn-delete {
+  color: #b33;
+}
